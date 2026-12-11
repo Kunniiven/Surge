@@ -3,8 +3,8 @@
 # SOURCE: https://github.com/erwanjun/surge-claude-rules/blob/main/Surge/Claude-Core.list
 # UPSTREAM UPDATED: 2026-11-18
 # UPDATED: 2026-12-11
-# DOMAIN-SUFFIX: 14
-# DOMAIN: 5
+# DOMAIN-SUFFIX: 13
+# DOMAIN: 6
 # IP-CIDR: 2
 # IP-CIDR6: 1
 # IP-ASN: 1
@@ -36,7 +36,7 @@ IP-ASN,399358,no-resolve
 # Additional third-party services (shared across applications)
 DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
+DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN-KEYWORD,datadoghq
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,intercom.io
